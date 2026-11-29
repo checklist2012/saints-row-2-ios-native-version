@@ -1,4 +1,4 @@
-[ locked 30 fps / tested on Ipad A16 ]
+[ locked 30 fps / tested on Ipad A16 / Metal native renderer! ]
 
 RIP Mike Watson. I hate PC port bitcrushed audio situation... So thats an iOS/iPadOS .ipa version recompiled from XBOX360, i am also have an macos not app-packed version, but without AI i am laziest sloppy person in the universe, so i am not gonna upload it, cause its very messy (project file structure, etc) pardon me.
 
