@@ -1,6 +1,6 @@
 RIP Mike Watson. I hate PC port bitcrushed audio situation... So thats an iOS/iPadOS .ipa version recompiled from XBOX360, i am also have an macos not app-packed version, but without AI i am laziest sloppy person in the universe, so i am not gonna upload it, cause its very messy (project file structure, etc) pardon me.
 
-Rexglue recomp. No source provided cause AI subscription is gone and i am too lazy to upload source myself =), sorry. Compiled ipa link in readme (because of 25MB github file limit). Game files from US/EU XBOX360 ISO, use xtafkit extractor if u are on MacOS.
+Rexglue recomp. No source provided cause AI subscription is gone and i am too lazy to upload source myself =), sorry. Compiled ipa link below (because of 25MB github file limit). Game files from US/EU XBOX360 ISO, use xtafkit extractor if u are on MacOS.
 
 Install downloaded .ipa in LiveContainer, launch it once, then transfer all xbox360 EU/USA iso exctracted files to "game" folder inside LiveContainer application folder.
 
